@@ -7,8 +7,8 @@ env:
   - name: TEST_SECRET
     value: "${TEST_SECRET}"
 
-  - name: client-id
-    value: "${client-id}"
+  - name: DATABRICKS_HOST
+    value: "${DATABRICKS_HOST}"
     
-  - name: cosmos-auth-key
-    value: "${cosmos-auth-key}"
+  - name: DATABRICKS_PATH
+    value: "${DATABRICKS_PATH}"
