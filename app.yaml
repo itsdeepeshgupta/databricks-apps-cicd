@@ -6,3 +6,9 @@ env:
 
   - name: TEST_SECRET
     value: "${TEST_SECRET}"
+
+  - name: client-id
+    value: "${client-id}"
+    
+  - name: cosmos-auth-key
+    value: "${cosmos-auth-key}"
