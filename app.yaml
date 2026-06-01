@@ -1,8 +1,8 @@
 command: ["npm", "start"]
 
 env:
-  - name: TEST_SECRET
-    valueFrom: TEST_SECRET
-
   - name: CLIENT_ID
-    valueFrom: CLIENT_ID
+    value: "test-client"
+
+  - name: TEST_SECRET
+    value: "${TEST_SECRET}"
