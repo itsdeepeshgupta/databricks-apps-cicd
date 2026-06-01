@@ -1,0 +1,20 @@
+name: Deploy Databricks App
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Replace Secret
+        run: |
+          sed -i "s|\${TEST_SECRET}|${{ secrets.TEST_SECRET }}|g" app.yaml
+
+      - name: Verify
+        run: cat app.yaml
