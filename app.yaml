@@ -1,0 +1,8 @@
+command: ["npm", "start"]
+
+env:
+  - name: CLIENT_ID
+    value: "test-client"
+
+  - name: TEST_SECRET
+    value: "hello-world"
